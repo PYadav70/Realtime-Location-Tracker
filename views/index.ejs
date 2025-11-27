@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Realtime Tracker</title>
+
+  <!-- served from public/css/style.css -->
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <!-- Leaflet CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <!-- socket.io client served automatically at /socket.io/socket.io.js -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- Leaflet JS (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+
+  <!-- your script served from public/js/script.js -->
+  <script src="/js/script.js"></script>
+</body>
+</html>
